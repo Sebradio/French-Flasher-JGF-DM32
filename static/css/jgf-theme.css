@@ -1,0 +1,59 @@
+/* Thème personnalisé Vert Radioamateur — French Flasher JGF (F4JGF) */
+:root,
+:root[data-theme="dark"] {
+  --bg: #05130d;
+  --surface: #0b2218;
+  --surface-2: #123325;
+  --ink: #ecfdf5;
+  --muted: #86efac;
+  --line: #1e4d38;
+  --accent: #22c55e;
+  --accent-ink: #03150b;
+  --accent-2: #10b981;
+  --good: #22c55e;
+  --bad: #f43f5e;
+  --warn: #f59e0b;
+}
+
+:root[data-theme="light"] {
+  --bg: #f0fdf4;
+  --surface: #ffffff;
+  --surface-2: #dcfce7;
+  --ink: #052e16;
+  --muted: #166534;
+  --line: #bbf7d0;
+  --accent: #16a34a;
+  --accent-ink: #ffffff;
+  --accent-2: #059669;
+}
+
+.site-header {
+  border-bottom: 2px solid var(--accent);
+  background: linear-gradient(90deg, var(--surface) 0%, var(--surface-2) 100%);
+}
+
+.jgf-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #03150b;
+  font-weight: 800;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+}
+
+.station-model {
+  color: var(--accent) !important;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.btn-primary,
+button.primary {
+  background: var(--accent) !important;
+  color: var(--accent-ink) !important;
+  border-color: transparent !important;
+}
