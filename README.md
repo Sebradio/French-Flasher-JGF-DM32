@@ -11,6 +11,7 @@
   - **Basic Privacy (clés séquentielles 1..255)** : active `Basic` et attribue automatiquement les clés `1` à `255` (`+0x36`).
   - **Mode Écoute libre** : retire la liste RX des canaux sélectionnés en un clic.
 - **Lecture / Écriture directe** sur la radio par câble USB (Web Serial sous Chrome ou Edge).
+- téléchargement Ici :https://github.com/Sebradio/French-Flasher-JGF-DM32/releases/download/v1.0/FrenchFlasherJGF_DM32_v2.exe
 
 ---
 
